@@ -47,6 +47,11 @@ store = {
         },
         ReviewImages: [imagesData],
       },
+    new: {
+      [reviewId]: {
+        reviewData
+       }
+    },
       optionalOrderedList: [],
     },
   },
